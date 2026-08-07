@@ -156,6 +156,11 @@ export default function AboutPage() {
       </main>
 
       <Footer />
+
+      {/* Stripe domain verification code */}
+      <div className="mx-auto max-w-5xl px-4 pb-4">
+        <p className="text-[11px] text-slate-400">mjuaR5</p>
+      </div>
     </div>
   );
 }
