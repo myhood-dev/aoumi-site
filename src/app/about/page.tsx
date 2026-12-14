@@ -41,7 +41,7 @@ const companyInfo = [
   {
     label: "事業内容",
     value:
-      "ITサービスの企画・開発・運用\nコミュニティ運営\nコンテンツの企画・制作\nクリティカルスプリント（顧客体験と採用定着力強化の事業伴走）",
+      "コマース・ブランド事業\n国内外の商品販売・流通\nコンテンツの企画・制作\nITサービスの企画・開発・運用",
   },
   { label: "役員", value: "代表取締役 CEO  渡辺 啓太" },
   { label: "適格請求書発行事業者登録番号", value: "T5190001030337" },
@@ -62,8 +62,7 @@ export default function AboutPage() {
             会社概要
           </h1>
           <p className="mt-4 text-sm leading-relaxed text-slate-500 md:text-[15px]">
-            青海株式会社（Aoumi Inc.）は、人の創造的な挑戦と信用を可視化する
-            デジタルサービスとコミュニティを企画・運営する会社です。
+            青海株式会社（Aoumi Inc.）は、AIとプロモーションを活用し、商品の発掘から国内外の販売までを手掛けるAIネイティブ商社です。
           </p>
         </Reveal>
 
@@ -92,14 +91,13 @@ export default function AboutPage() {
               Theme
             </p>
             <h2 className="mt-3 text-2xl font-bold tracking-tight text-slate-900 md:text-3xl">
-              GAFAをリバースエンジニアリングする
+              We believe in the potential of people&apos;s creative challenges
             </h2>
             <p className="mt-4 text-sm leading-[1.9] text-slate-600 md:text-[15px]">
-              GAFAが20年かけて築いた「インプレッションを加速させ、人の消費を促すためのデータプラットフォーム」をリバースエンジニアリングし、
-              その構造を「個人の信用と関係性を可視化・資産化して人の挑戦を加速させるプラットフォーム」へ昇華させる。
-              消費を煽る構造から、挑戦を積み上げる構造へ。
-              80億人のアイデンティティを、80億通りの環境で表現できる世界を目指します。
+              青海は人の創造的な挑戦の可能性を信じています。
             </p>
+            <h2 className="mt-12 text-3xl font-bold">商業を、再発明する。</h2>
+            <p className="mt-4 leading-relaxed text-slate-600">創造的な挑戦から生まれた価値を、必要とする人に届ける。AIとプロモーションを活用して商業の可能性を広げ、次の挑戦につながる経済循環をつくります。</p>
           </div>
         </Reveal>
 

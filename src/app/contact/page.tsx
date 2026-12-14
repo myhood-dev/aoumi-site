@@ -30,8 +30,8 @@ export default function ContactPage() {
             </h1>
             <p className="mt-4 max-w-2xl text-sm leading-[1.9] text-slate-600 md:text-[15px]">
               青海株式会社へのご相談・お問い合わせは、下記のフォームからお送りください。
-              クリティカルスプリント・MyHood・フロントライン・採用パートナー・取材など、どんな内容でもお気軽にご連絡ください。
-              2〜3営業日以内に担当よりご連絡いたします。
+              商品のお取り扱い、仕入れ、販路開拓、海外展開、商品開発、事業提携など、お気軽にご連絡ください。
+              
             </p>
           </Reveal>
 
