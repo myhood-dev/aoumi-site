@@ -84,19 +84,11 @@ export default function AboutPage() {
           </dl>
         </Reveal>
 
-        {/* Theme */}
         <Reveal delay={200}>
           <div className="mt-20">
-            <p className="text-[11px] font-semibold tracking-[0.3em] uppercase text-cyan-600/80">
-              Theme
-            </p>
-            <h2 className="mt-3 text-2xl font-bold tracking-tight text-slate-900 md:text-3xl">
-              We believe in the potential of people&apos;s creative challenges
-            </h2>
-            <p className="mt-4 text-sm leading-[1.9] text-slate-600 md:text-[15px]">
-              青海は人の創造的な挑戦の可能性を信じています。
-            </p>
-            <h2 className="mt-12 text-3xl font-bold">商業を、再発明する。</h2>
+            <p className="text-[11px] font-semibold tracking-[0.3em] uppercase text-cyan-700">Mission</p>
+            <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-900">商業を、再発明する。</h2>
+            <p className="mt-2 text-lg text-slate-500">Reinventing Commerce.</p>
             <p className="mt-4 leading-relaxed text-slate-600">創造的な挑戦から生まれた価値を、必要とする人に届ける。AIとプロモーションを活用して商業の可能性を広げ、次の挑戦につながる経済循環をつくります。</p>
           </div>
         </Reveal>
@@ -152,6 +144,14 @@ export default function AboutPage() {
           </div>
         </Reveal>
       </main>
+
+      <section className="ocean-hero text-slate-900">
+        <div className="mx-auto max-w-7xl px-5 py-24 md:px-10 md:py-32">
+          <p className="text-xs font-semibold tracking-[.25em] text-cyan-800">OUR PHILOSOPHY</p>
+          <h2 lang="en" className="mt-8 max-w-5xl text-3xl font-light leading-tight md:text-6xl">We believe in the potential of people&apos;s creative challenges</h2>
+          <p className="mt-8 text-base leading-relaxed text-slate-700">青海は人の創造的な挑戦の可能性を信じています。</p>
+        </div>
+      </section>
 
       <Footer />
 
