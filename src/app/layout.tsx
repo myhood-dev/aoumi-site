@@ -22,15 +22,16 @@ export const metadata: Metadata = {
     title: "青海株式会社",
     description:
       "青海はAIとプロモーションで需要を創り、商流を変えるAIネイティブ商社です。",
-    url: "https://www.aoumi.art",
     siteName: "青海株式会社",
     type: "website",
     locale: "ja_JP",
+    images: [{url:"/opengraph-image",width:1200,height:630,alt:"青海株式会社 商業を、再発明する。"}],
 
   },
 
   twitter: {
     card: "summary_large_image",
+    images: ["/opengraph-image"],
     title: "青海株式会社",
     description:
       "青海はAIとプロモーションで需要を創り、商流を変えるAIネイティブ商社です。",

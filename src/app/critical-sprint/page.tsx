@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import { SectionLabel } from "@/components/CommerceContent";
 
 export const metadata: Metadata = {
-  title: "クリティカルスプリント | 青海株式会社",
+  title: "店舗集客・事業開発・実行支援（クリティカルスプリント） | 青海株式会社", alternates: {canonical:"/critical-sprint"}, openGraph: {title:"店舗集客・事業開発・実行支援 | 青海株式会社",url:"/critical-sprint",description:"店舗経営者・若手起業家・アトツギの集客、顧客体験、新規事業を戦略から実行まで支援。",images:["/opengraph-image"]},
   description: "創業直後の20〜30代の起業家、アトツギ・第二創業に挑む経営者へ。飲食店、美容サロン、ジム、自動車販売などの店舗ビジネスを中心に、集客・販売・顧客体験・採用・AI活用を支援。法人初回30分無料、スポット相談90分11,000円。"
 };
 
@@ -25,14 +25,6 @@ const fields = [
   {en:"AI & Product",title:"AI活用・プロダクト開発",items:["AIによる業務効率化","業務アプリ・Webサービス","MVP開発・自動化"],outcome:"業務改善や新しいサービスの具体案を実装に移す。"}
 ];
 
-const challenges = [
-  ["01", "新規のお客様が、なかなか増えない。", "紹介や常連客への依存が大きく、SNS・検索・広告から予約や来店につなげられていない。"],
-  ["02", "新規事業が、構想で止まっている。", "顧客や収益モデルの仮説を整理し、実際の市場で検証したい。"],
-  ["03", "来店しても、購入や再来店につながらない。", "予約から接客、購入、アフターフォローまでの顧客体験を見直し、成約率やリピート率を改善したい。"],
-  ["04", "AIを、事業に活かせていない。", "業務効率化や新しい顧客体験につなげる具体的な方法がわからない。"],
-  ["05", "若手に、企業の魅力が伝わらない。", "採用の見せ方や応募までの導線、入社前の接点に課題がある。"],
-  ["06", "顧客体験や社外との接点を改善したい。", "店舗・サービス体験を見直したい。イベントや共創企画を形にしたい。"]
-];
 const industries = [
   {en:"Food & Beverage",title:"飲食店・カフェ",examples:"レストラン、居酒屋、カフェ、菓子店、複数店舗の飲食企業など",support:"メニュー・価格設計、SNSやGoogleマップからの集客、予約・来店導線、再来店施策。"},
   {en:"Beauty & Wellness",title:"美容・サロン",examples:"美容室、理容室、ネイル・まつ毛サロン、エステなど",support:"新規予約の獲得、指名・再来店の促進、施術メニューや価格設計、採用広報。"},
@@ -139,11 +131,7 @@ export default function CriticalSprintPage() {
             <p className="mt-6 text-sm leading-7 text-slate-600">掲載した相談例は支援の想定例です。消費者向け商品・EC・Webサービスなどの創業期のご相談も歓迎します。製造業・卸売業については、一般消費者向けの商品・サービスやブランド開発を中心にご相談ください。</p>
           </div>
         </section>
-        <section className="mx-auto max-w-7xl px-5 py-20 md:px-10 md:py-28">
-          <SectionLabel>Your challenges</SectionLabel>
-          <h2 className="mt-5 text-3xl font-semibold tracking-tight text-slate-900 md:text-5xl">事業の成長を止めているものは、何か。</h2>
-          <div className="mt-12 grid gap-px border border-slate-200 bg-slate-200 md:grid-cols-2">{challenges.map(([no,title,detail])=><article key={no} className="bg-white p-7 md:p-10"><span className="text-3xl font-light text-cyan-700">{no}</span><h3 className="mt-5 text-xl font-semibold text-slate-900">{title}</h3><p className="mt-4 leading-8 text-slate-600">{detail}</p></article>)}</div>
-        </section>
+
         <section className="ocean-panel"><div className="mx-auto max-w-7xl px-5 py-20 md:px-10 md:py-28">
           <SectionLabel>Our approach</SectionLabel>
           <h2 className="mt-5 text-3xl font-semibold tracking-tight text-slate-900 md:text-5xl">考えるだけで、終わらない。</h2>
@@ -152,8 +140,8 @@ export default function CriticalSprintPage() {
         </div></section>
         <section className="sprint-dark"><div className="mx-auto max-w-7xl px-5 py-20 md:px-10 md:py-28">
           <p className="text-xs font-semibold tracking-[.24em] text-teal-300">EXPERTISE</p>
-          <h2 className="mt-5 text-3xl font-semibold text-white md:text-5xl">事業を動かす、6つの専門領域。</h2>
-          <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{fields.map((field,i)=><article key={field.en} className="flex flex-col rounded-2xl border border-white/15 bg-white/[.05] p-7"><span className="text-xs font-semibold tracking-widest text-teal-300">0{i+1} / {field.en}</span><h3 className="mt-5 text-xl font-semibold text-white">{field.title}</h3><ul className="mt-5 space-y-3 text-sm leading-7 text-slate-200">{field.items.map(item=><li key={item} className="flex gap-3"><span aria-hidden="true" className="text-teal-300">—</span>{item}</li>)}</ul><div className="mt-auto pt-6"><div className="border-t border-white/20 pt-5"><p className="text-xs font-semibold text-teal-300">目指す成果</p><p className="mt-2 text-sm leading-7 text-slate-200">{field.outcome}</p></div></div></article>)}</div>
+          <h2 className="mt-5 text-3xl font-semibold text-white md:text-5xl">店舗の需要創出から、事業の成長へ。</h2>
+          <div className="mt-8 rounded-2xl border border-teal-300/40 bg-teal-300/10 p-6 md:p-8"><p className="text-sm font-semibold text-teal-200">中核となる支援</p><h3 className="mt-3 text-2xl font-bold text-white">集客・販売・顧客体験</h3><p className="mt-3 max-w-3xl leading-8 text-slate-200">認知から予約・来店、購入、再来店まで。店舗の売上につながる顧客接点を設計し、必要に応じて新規事業、採用、共創、AI活用まで支援します。</p></div><div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{[fields[2],fields[1],fields[0],fields[3],fields[4],fields[5]].map((field,i)=><article key={field.en} className="flex flex-col rounded-2xl border border-white/15 bg-white/[.05] p-7"><span className="text-xs font-semibold tracking-widest text-teal-300">0{i+1} / {field.en}</span><h3 className="mt-5 text-xl font-semibold text-white">{field.title}</h3><ul className="mt-5 space-y-3 text-sm leading-7 text-slate-200">{field.items.map(item=><li key={item} className="flex gap-3"><span aria-hidden="true" className="text-teal-300">—</span>{item}</li>)}</ul><div className="mt-auto pt-6"><div className="border-t border-white/20 pt-5"><p className="text-xs font-semibold text-teal-300">目指す成果</p><p className="mt-2 text-sm leading-7 text-slate-200">{field.outcome}</p></div></div></article>)}</div>
         </div></section>
         <section id="cases" className="mx-auto max-w-7xl scroll-mt-36 px-5 py-20 md:px-10 md:py-28">
           <SectionLabel>Case studies</SectionLabel>

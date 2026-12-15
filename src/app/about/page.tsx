@@ -24,7 +24,7 @@ const principles = [
     principle:
       "シンプルな問題を複雑に解くのではなく、より多くの問題をシンプルに解く。シンプルに解けるまで向き合う。",
     detail:
-      "機能を足して誤魔化すのではなく、本質を捉え直して、誰にでも使える形まで磨き切る。",
+      "機能を足して誤魔化すのではなく、課題を捉え直して、誰にでも使える形まで磨き切る。",
   },
   {
     num: "04",
@@ -93,6 +93,8 @@ export default function AboutPage() {
           </div>
         </Reveal>
 
+        <Reveal delay={210}><div className="mt-16 border-t border-slate-200 pt-10"><p className="text-xs font-semibold tracking-widest text-cyan-700">VISION</p><h2 className="mt-4 text-3xl font-bold">価値あるものが、あるべき場所に届く世界。</h2><p className="mt-5 leading-8 text-slate-700">地域で生まれた商品やサービスが、地域の外でも必要とされる人へ届くように。青海は、需要を見つけ、価値を伝え、販売につなげる仕組みを育てていきます。</p></div></Reveal>
+        <Reveal delay={215}><div className="mt-16 border-t border-slate-200 pt-10"><p className="text-xs font-semibold tracking-widest text-cyan-700">FOUNDER</p><h2 className="mt-4 text-2xl font-bold">代表者について</h2><p className="mt-4 font-semibold">代表取締役 CEO 渡辺 啓太</p><p className="mt-4 leading-8 text-slate-700">個人事業として地域の店舗・企業の営業やマーケティング、事業づくりを支援し、2023年に青海株式会社を設立。現在は自社サービスの開発、コマース事業、事業開発・実行支援に取り組んでいます。</p><Link href="/critical-sprint#cases" className="mt-5 inline-block font-semibold text-teal-800">過去の支援実績を見る →</Link></div></Reveal>
         {/* Product Design Principles */}
         <Reveal delay={220}>
           <div className="mt-14">
