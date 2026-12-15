@@ -6,7 +6,7 @@ import { SectionLabel } from "@/components/CommerceContent";
 
 export const metadata: Metadata = {
   title: "クリティカルスプリント | 青海株式会社",
-  description: "創業直後の20〜30代の起業家、アトツギ・第二創業に挑む経営者へ。製造業・食品・卸売・小売などの事業開発、販路開拓、採用、AI活用を支援。法人初回30分無料、スポット相談90分11,000円。"
+  description: "創業直後の20〜30代の起業家、アトツギ・第二創業に挑む経営者へ。飲食店、美容サロン、ジム、自動車販売などの店舗ビジネスを中心に、集客・販売・顧客体験・採用・AI活用を支援。法人初回30分無料、スポット相談90分11,000円。"
 };
 
 const plans = [
@@ -19,27 +19,27 @@ const plans = [
 const fields = [
   {en:"Business Development",title:"事業開発",items:["新規事業の立ち上げ","事業戦略・収益モデル設計","商品企画・市場検証"],outcome:"事業仮説を具体化し、市場での検証に進める。"},
   {en:"Customer Experience",title:"顧客体験の設計",items:["店舗・サービス体験の改善","顧客導線の設計","顧客接点の価値向上"],outcome:"顧客体験と購買導線の改善案が形になる。"},
-  {en:"Marketing & Sales",title:"マーケティング・販売",items:["販売戦略・販路開拓","SNS・動画・コンテンツ","ブランド・プロモーション設計"],outcome:"顧客に響く訴求と販売戦略が明確になる。"},
+  {en:"Marketing & Sales",title:"マーケティング・販売",items:["集客戦略・予約・購入導線","SNS・動画・コンテンツ","ブランド・プロモーション設計"],outcome:"認知から予約・来店・購入までの導線と改善施策が明確になる。"},
   {en:"Employer Branding",title:"採用・組織の魅力設計",items:["若手採用の戦略設計","企業の魅力の言語化","採用コンテンツ・導線改善"],outcome:"若手に伝わる採用の軸と企業の魅力が整理される。"},
   {en:"Co-Creation",title:"共創・コミュニティ",items:["イベント・共創企画","企業と若手の接点づくり","実践機会・コミュニティ設計"],outcome:"イベントや共創企画の実施、新たな事業機会につなげる。"},
   {en:"AI & Product",title:"AI活用・プロダクト開発",items:["AIによる業務効率化","業務アプリ・Webサービス","MVP開発・自動化"],outcome:"業務改善や新しいサービスの具体案を実装に移す。"}
 ];
 
 const challenges = [
-  ["01", "商品はあるのに、売上が伸びない。", "新規顧客を獲得する仕組みがなく、既存の取引先や紹介に依存している。"],
+  ["01", "新規のお客様が、なかなか増えない。", "紹介や常連客への依存が大きく、SNS・検索・広告から予約や来店につなげられていない。"],
   ["02", "新規事業が、構想で止まっている。", "顧客や収益モデルの仮説を整理し、実際の市場で検証したい。"],
-  ["03", "販路や発信が、広がらない。", "SNS・広告・ECを活用したいが、戦略や実行する人材が足りない。"],
+  ["03", "来店しても、購入や再来店につながらない。", "予約から接客、購入、アフターフォローまでの顧客体験を見直し、成約率やリピート率を改善したい。"],
   ["04", "AIを、事業に活かせていない。", "業務効率化や新しい顧客体験につなげる具体的な方法がわからない。"],
   ["05", "若手に、企業の魅力が伝わらない。", "採用の見せ方や応募までの導線、入社前の接点に課題がある。"],
   ["06", "顧客体験や社外との接点を改善したい。", "店舗・サービス体験を見直したい。イベントや共創企画を形にしたい。"]
 ];
 const industries = [
-  {en:"Manufacturing",title:"製造業・部品メーカー",examples:"金属加工、機械部品、樹脂加工、OEMメーカーなど",support:"自社技術を活かした新商品企画、BtoBの販路開拓、採用広報。"},
-  {en:"Food & Beverage",title:"食品製造・食品商社",examples:"加工食品、菓子、調味料、地域の食品メーカーなど",support:"自社ブランドの企画、EC販売、商品訴求や海外市場の検証。"},
-  {en:"Wholesale & Trading",title:"卸売・専門商社",examples:"食品卸、生活用品卸、資材・工具の専門商社など",support:"卸売以外の収益源づくり、D2C・ECへの展開、販売業務の改善。"},
-  {en:"Craft & Lifestyle",title:"工芸・生活用品メーカー",examples:"日用品、雑貨、伝統工芸、インテリア用品など",support:"商品の価値の言語化、ブランド設計、国内外の新しい販路。"},
-  {en:"Retail",title:"小売・専門店",examples:"地域の小売店、専門店、複数店舗を運営する企業など",support:"店舗体験・購買導線の改善、SNS発信、ECとの連携。"},
-  {en:"Hospitality & Services",title:"飲食・宿泊・地域サービス",examples:"飲食店、旅館・ホテル、地域密着型サービスなど",support:"顧客体験の設計、商品・サービス企画、集客施策や業務改善。"}
+  {en:"Food & Beverage",title:"飲食店・カフェ",examples:"レストラン、居酒屋、カフェ、菓子店、複数店舗の飲食企業など",support:"メニュー・価格設計、SNSやGoogleマップからの集客、予約・来店導線、再来店施策。"},
+  {en:"Beauty & Wellness",title:"美容・サロン",examples:"美容室、理容室、ネイル・まつ毛サロン、エステなど",support:"新規予約の獲得、指名・再来店の促進、施術メニューや価格設計、採用広報。"},
+  {en:"Fitness & Sports",title:"ジム・フィットネス",examples:"パーソナルジム、フィットネスクラブ、ピラティス・ヨガスタジオなど",support:"体験予約から入会までの改善、会員継続施策、料金プランやSNS発信。"},
+  {en:"Automotive Retail",title:"自動車販売・カーサービス",examples:"新車・中古車販売店、地域ディーラー、カー用品・整備店など",support:"来店・商談予約の獲得、車両・サービスの魅力発信、接客から成約・再来店までの改善。"},
+  {en:"Retail & Lifestyle",title:"小売・専門店",examples:"アパレル、雑貨、生活用品、地域の専門店・多店舗企業など",support:"店舗コンセプト、購買導線、商品訴求、SNS・EC連携、リピーター施策。"},
+  {en:"Hospitality & Local Services",title:"宿泊・地域サービス",examples:"ホテル、旅館、体験施設、スクールなど",support:"予約導線の改善、体験価値の設計、地域の集客・販促、新サービス企画。"}
 ];
 const process = [["課題の特定","現状・顧客・目標を整理する。"],["戦略の設計","仮説と優先順位を決める。"],["施策の実行","合意した範囲で制作・開発・検証する。"],["検証・改善","結果から次の一手を決める。"]];
 const faq = [
@@ -48,8 +48,9 @@ const faq = [
   ["個人でも依頼できますか？","起業志望者・個人事業主・若手経営者向けに90分11,000円（税込）のスポット相談を用意しています。"],
   ["戦略だけでなく制作や実行も依頼できますか？","はい。実行支援スプリントでは、合意した範囲で制作・開発・施策実行を行います。"],
   ["アトツギや創業直後でも相談できますか？","はい。創業期の事業設計・初期顧客獲得から、承継前後の新規事業・ブランド開発までご相談いただけます。年齢や業種は一律の条件ではありません。"],
+  ["成果報酬での依頼は可能ですか？","案件に応じて、固定報酬と一部成果報酬を組み合わせる契約も可能です。対象となる成果、計測方法、報酬条件、契約期間は事前に個別に合意します。"],
   ["長期契約は必要ですか？","単発相談や短期プロジェクトから開始できます。継続伴走の契約期間は個別にご相談ください。"],
-  ["売上などの成果は保証されますか？","成果を保証するサービスではありません。目標・作業範囲・成果物を事前に合意し、検証と改善を進めます。"]
+  ["売上などの成果は保証されますか？","目標と評価指標を事前に合意し、成果に向けて検証と改善を進めます。売上・予約・来店などの結果を一律に保証するものではありませんが、案件によっては固定報酬と一部成果報酬を組み合わせた契約もご相談いただけます。"]
 ];
 const consultation = "/contact?service=corporate";
 const spot = "/contact?service=spot";
@@ -67,7 +68,7 @@ export default function CriticalSprintPage() {
             <p className="mt-8 text-sm font-medium text-slate-300">創業・第二創業に挑む経営者のための事業開発支援</p>
             <h1 className="mt-5 text-4xl font-semibold leading-tight tracking-tight text-white sm:text-6xl lg:text-7xl">企業の可能性を、<br/>事業の前進に。</h1>
             <p className="mt-8 max-w-xl text-lg leading-8 text-white">ゼロから事業をつくる人も、<br/>受け継いだ事業を進化させる人も。</p>
-            <p className="mt-5 max-w-2xl text-sm leading-8 text-slate-300 md:text-base">創業期の若手起業家には、最初の顧客と売上をつくる支援を。アトツギや地域企業の経営者には、自社ブランド、新規事業、販路開拓など、既存の経営資源を活かした次の成長を。戦略の設計から実行まで伴走します。</p>
+            <p className="mt-5 max-w-2xl text-sm leading-8 text-slate-300 md:text-base">創業期の若手起業家には、最初の顧客と売上をつくる支援を。店舗経営者やアトツギには、新規来店、予約・成約率、リピート率の改善、新店舗や新サービスの立ち上げを。戦略の設計から実行まで伴走します。</p>
             <div className="mt-9 flex flex-wrap gap-3">
               <Link href={consultation} className="rounded-full bg-white px-7 py-4 text-sm font-bold text-slate-950 hover:bg-teal-100">法人向け初回無料相談 →</Link>
               <Link href={spot} className="rounded-full border border-white/50 px-7 py-4 text-sm font-semibold text-white hover:bg-white/10">個人向けスポット相談 →</Link>
@@ -85,15 +86,15 @@ export default function CriticalSprintPage() {
               <p className="mt-3 text-sm font-medium text-slate-600">20〜30代を中心に、創業準備中〜創業3年程度の方</p>
               <p className="mt-5 leading-8 text-slate-700">専門技術や事業アイデアはあるものの、営業や経営の経験が少なく、何から優先するか悩んでいる方。</p>
               <ul className="mt-6 space-y-3 text-sm leading-7 text-slate-700"><li>・独立したばかりで、最初の顧客を獲得したい。</li><li>・アプリやサービスを作ったが、売り方が定まらない。</li><li>・受託から自社事業へ展開したい。</li><li>・価格設定や営業方法、次の一手を整理したい。</li></ul>
-              <div className="mt-7 border-t border-slate-200 pt-5"><p className="text-sm font-semibold text-teal-800">支援例</p><p className="mt-2 leading-7 text-slate-700">顧客像とサービスの設計、初期営業リスト・営業方針の整理、価格設定、市場検証の計画。</p><p className="mt-4 text-sm text-slate-600">スポット相談 11,000円／90分・税込</p><Link href={spot} className="ocean-button mt-5 inline-block rounded-full px-6 py-3 text-sm font-semibold text-white">スポット相談を申し込む →</Link></div>
+              <div className="mt-7 border-t border-slate-200 pt-5"><p className="text-sm font-semibold text-teal-800">支援例</p><p className="mt-2 leading-7 text-slate-700">顧客像とサービスの設計、最初の顧客を獲得する施策、価格設定、市場検証の計画。</p><p className="mt-4 text-sm text-slate-600">スポット相談 11,000円／90分・税込</p><Link href={spot} className="ocean-button mt-5 inline-block rounded-full px-6 py-3 text-sm font-semibold text-white">スポット相談を申し込む →</Link></div>
             </article>
             <article className="sprint-dark rounded-3xl p-7 md:p-10">
               <p className="text-xs font-semibold tracking-widest text-teal-300">02 / SECOND FOUNDING</p>
               <h3 className="mt-5 text-2xl font-semibold text-white">アトツギ・第二創業期の経営者</h3>
               <p className="mt-3 text-sm font-medium text-slate-300">承継予定・承継直後の後継者、既存企業の経営者・新規事業責任者</p>
-              <p className="mt-5 leading-8 text-slate-200">技術、設備、商品、顧客基盤を受け継ぎ、自分の代で新たな収益源や事業をつくりたい方。</p>
-              <ul className="mt-6 space-y-3 text-sm leading-7 text-slate-200"><li>・下請けや既存取引先への依存を減らしたい。</li><li>・自社ブランドやEC、海外販売に挑戦したい。</li><li>・新規事業を任せられる人材が社内にいない。</li><li>・若手採用や店舗・サービス体験を改善したい。</li></ul>
-              <div className="mt-7 border-t border-white/20 pt-5"><p className="text-sm font-semibold text-teal-300">支援例</p><p className="mt-2 leading-7 text-slate-200">既存資産を活かした商品企画、ブランド立ち上げ、販路開拓、採用広報、業務のAI活用。</p><p className="mt-4 text-sm text-slate-300">法人初回30分無料／実行支援33万円〜・税込</p><Link href={consultation} className="mt-5 inline-block rounded-full bg-white px-6 py-3 text-sm font-semibold text-slate-950 hover:bg-teal-100">法人向け初回無料相談 →</Link></div>
+              <p className="mt-5 leading-8 text-slate-200">店舗、顧客基盤、地域での信用やブランドを活かし、集客・売上を伸ばしたい方。承継前後に限らず、店舗の開業・拡張・リニューアルにも対応します。</p>
+              <ul className="mt-6 space-y-3 text-sm leading-7 text-slate-200"><li>・紹介や常連客だけに頼らず、新規来店を増やしたい。</li><li>・SNSやGoogleマップからの予約・来店を増やしたい。</li><li>・新店舗や新メニュー、新サービスを立ち上げたい。</li><li>・若手採用や店舗・サービス体験を改善したい。</li></ul>
+              <div className="mt-7 border-t border-white/20 pt-5"><p className="text-sm font-semibold text-teal-300">支援例</p><p className="mt-2 leading-7 text-slate-200">店舗のコンセプト設計、集客・予約導線、接客体験、リピート施策、採用広報、業務のAI活用。</p><p className="mt-4 text-sm text-slate-300">法人初回30分無料／実行支援33万円〜・税込</p><Link href={consultation} className="mt-5 inline-block rounded-full bg-white px-6 py-3 text-sm font-semibold text-slate-950 hover:bg-teal-100">法人向け初回無料相談 →</Link></div>
             </article>
           </div>
           <p className="mt-5 text-sm leading-7 text-slate-600">年齢・創業年数は主な対象の目安です。事業承継に関する税務・法務・株式移転ではなく、承継前後の事業づくりを支援します。</p>
@@ -101,12 +102,12 @@ export default function CriticalSprintPage() {
         <section className="bg-[#f4f7f7]">
           <div className="mx-auto max-w-7xl px-5 py-20 md:px-10 md:py-28">
             <SectionLabel>Focus industries</SectionLabel>
-            <h2 className="mt-5 text-3xl font-semibold tracking-tight text-slate-900 md:text-5xl">商品・技術を持つ企業の、次の成長へ。</h2>
-            <p className="mt-5 max-w-3xl leading-8 text-slate-600">愛知・三重・岐阜などの地域企業を中心に、ものづくりと流通に関わる業界を重点支援領域としています。オンラインで地域外からのご相談も受け付けます。</p>
+            <h2 className="mt-5 text-3xl font-semibold tracking-tight text-slate-900 md:text-5xl">お客様と直接向き合う、店舗ビジネスへ。</h2>
+            <p className="mt-5 max-w-3xl leading-8 text-slate-600">飲食、美容、フィットネス、自動車販売など、一般消費者に商品・サービスを届けるBtoCの店舗ビジネスを重点支援領域としています。愛知・三重・岐阜を中心に、地域外からのオンライン相談も受け付けます。</p>
             <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {industries.map(industry=><article key={industry.en} className="flex flex-col rounded-2xl border border-slate-200 bg-white p-7"><p className="text-xs font-semibold tracking-widest text-teal-700">{industry.en}</p><h3 className="mt-4 text-xl font-semibold text-slate-900">{industry.title}</h3><p className="mt-3 text-sm leading-7 text-slate-600">{industry.examples}</p><div className="mt-auto pt-6"><div className="border-t border-slate-200 pt-4"><p className="text-xs font-semibold text-teal-800">相談・支援の例</p><p className="mt-2 text-sm leading-7 text-slate-700">{industry.support}</p></div></div></article>)}
             </div>
-            <p className="mt-6 text-sm leading-7 text-slate-600">掲載した業界・相談例は支援方針と想定例であり、個別の受託実績を示すものではありません。IT・Webサービス、専門サービスなどの創業期のご相談も歓迎します。</p>
+            <p className="mt-6 text-sm leading-7 text-slate-600">掲載した相談例は支援の想定例です。消費者向け商品・EC・Webサービスなどの創業期のご相談も歓迎します。製造業・卸売業については、一般消費者向けの商品・サービスやブランド開発を中心にご相談ください。</p>
           </div>
         </section>
         <section className="mx-auto max-w-7xl px-5 py-20 md:px-10 md:py-28">
@@ -156,6 +157,7 @@ export default function CriticalSprintPage() {
               ))}
             </div>
             <p className="mt-6 text-sm leading-7 text-slate-600">表示価格は税込です。事業戦略・実行支援・伴走の費用、納期、成果物、外部サービス利用料などは事前にご相談のうえ決定します。お問い合わせのみで契約や決済が成立することはありません。</p>
+            <div className="mt-6 rounded-2xl border border-teal-200 bg-white p-6"><p className="text-sm font-semibold text-teal-800">固定報酬＋一部成果報酬にも対応</p><p className="mt-2 text-sm leading-7 text-slate-700">実行支援・事業伴走では、案件に応じて一部成果報酬を組み合わせた契約もご相談いただけます。成果指標・計測方法・報酬条件は個別に合意します。</p></div>
           </div>
         </section>
         <section className="mx-auto max-w-7xl px-5 py-20 md:px-10 md:py-28">
