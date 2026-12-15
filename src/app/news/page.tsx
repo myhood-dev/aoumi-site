@@ -12,17 +12,7 @@ type NewsItem = {
   link?: { label: string; href: string };
 };
 
-const newsItems: NewsItem[] = [
-  {
-    date: "2026-03-15",
-    title: "「起業家の本音」YouTubeチャンネルを始動",
-    body: "起業家の思想の可視化を目的としたYouTubeチャンネル「起業家の本音」を開設しました。従来のピッチ（プレゼン）ではなく、起業家同士の対話を通じて、プロダクトに込められた考えや価値を明らかにします。起業家が中心となり、お互いが動きやすくなるためのハブとなるコンテンツを目指しています。特に地域で活動する起業家が、異なるコミュニティに対して自身のアイデンティティや文脈を伝える際の手助けとなることを意図しています。起業家自身の活動を加速させるだけでなく、動画を見た視聴者が「挑戦」に向けた行動変容を起こすきっかけになることを最終的な意義として掲げています。すでに数本の動画が撮影されており、今後順次アップロードされる予定です。",
-    link: {
-      label: "チャンネルを見る",
-      href: "https://www.youtube.com/@%E8%B5%B7%E6%A5%AD%E5%AE%B6%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB/",
-    },
-  },
-];
+const newsItems: NewsItem[] = [];
 
 export default function NewsPage() {
   const hasNews = newsItems.length > 0;

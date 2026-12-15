@@ -29,3 +29,18 @@ body {
   background: rgba(6, 182, 212, 0.15);
   color: #0f172a;
 }
+
+:focus-visible { outline: 2px solid #176b8a; outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
+
+.ocean-hero { background: radial-gradient(ellipse at 92% 12%, #a5f3fc 0%, transparent 54%), radial-gradient(ellipse at 8% 95%, #a7f3d0 0%, transparent 58%), linear-gradient(125deg, #ffffff 0%, #f0f9ff 47%, #e0f2fe 100%); }
+.ocean-panel { background: radial-gradient(ellipse at 96% 5%, #bae6fd 0%, transparent 65%), linear-gradient(135deg, #f0fdfa 0%, #ccfbf1 52%, #e0f2fe 100%); }
+.ocean-footer { background: radial-gradient(ellipse at 90% 110%, #a7f3d0 0%, transparent 65%), linear-gradient(120deg, #f8fafc, #e0f2fe 50%, #ccfbf1); }
+.ocean-ink { color: #087c91; background: linear-gradient(100deg, #0e7490, #0369a1 48%, #047857); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.ocean-button { background: linear-gradient(110deg, #0e7490, #0369a1 52%, #047857); box-shadow: 0 8px 24px #0891b21c; transition: filter .2s; }
+.ocean-button:hover { filter: brightness(.9); }
+
+/* Diagonal brand gradient for the main hero only; dark copy remains readable. */
+.ocean-main-hero { background: linear-gradient(135deg, #38bdf8 0%, #67e8d4 22%, #a5f3fc 46%, #e0f7fa 72%, #ffffff 100%); }
+
+.sprint-dark { background: radial-gradient(ellipse at 98% 100%, #155e63 0%, transparent 65%), linear-gradient(135deg,#080a0b 12%,#10191a 60%,#12383b 100%); color: #fff; }
