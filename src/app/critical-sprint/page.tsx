@@ -6,30 +6,32 @@ import { SectionLabel } from "@/components/CommerceContent";
 
 export const metadata: Metadata = {
   title: "クリティカルスプリント | 青海株式会社",
-  description: "中小企業のマーケティング・新規事業・販路開拓を戦略から実行まで支援。法人初回30分無料、個人向け90分スポット相談11,000円。"
+  description: "中小企業の事業開発・顧客体験・マーケティング・採用・共創・AI活用を戦略から実行まで支援。法人初回30分無料、個人向け90分スポット相談11,000円。"
 };
 
 const plans = [
   { no: "01", en: "SPOT SESSION", name: "スポット相談", price: "11,000", suffix: "円", unit: "90分・税込", target: "起業志望者・個人事業主・若手経営者", desc: "事業アイデア、起業、営業、マーケティング、AI活用の悩みを整理し、次の行動を明確にします。", items: ["オンライン90分", "事前ヒアリング", "課題整理・アクションの提案"] },
   { no: "02", en: "STRATEGY SPRINT", name: "事業戦略スプリント", price: "55,000", suffix: "円", unit: "1プロジェクト・税込", target: "個人事業主・スタートアップ・中小企業", desc: "テーマを一つに絞り、顧客・提供価値・収益モデル・販売戦略の設計を支援します。", items: ["期間の目安：1〜2週間", "打ち合わせ2回", "戦略・施策資料の納品"] },
-  { no: "03", en: "EXECUTION SPRINT", name: "実行支援スプリント", price: "110,000", suffix: "円〜", unit: "1プロジェクト・税込", target: "具体的な事業課題を抱える企業", desc: "LP制作、プロモーション企画、AI業務自動化、業務アプリ開発などを、合意した範囲で実行します。", items: ["期間の目安：2〜4週間", "成果物・作業範囲を事前に合意", "個別見積もり"] },
-  { no: "04", en: "BUSINESS PARTNER", name: "事業伴走パートナー", price: "220,000", suffix: "円〜", unit: "月額・税込", target: "事業成長を加速させたい中小企業", desc: "経営者と連携し、事業戦略、マーケティング、販売、AI活用を横断的に支援します。", items: ["定例会議・進捗確認", "合意した範囲での実行支援", "稼働範囲・契約期間は個別見積もり"] }
+  { no: "03", en: "EXECUTION SPRINT", name: "実行支援スプリント", price: "110,000", suffix: "円〜", unit: "1プロジェクト・税込", target: "具体的な事業課題を抱える企業", desc: "LP制作、プロモーション企画、顧客体験・採用導線の改善、共創企画、AI業務自動化などを、合意した範囲で実行します。", items: ["期間の目安：2〜4週間", "成果物・作業範囲を事前に合意", "個別見積もり"] },
+  { no: "04", en: "BUSINESS PARTNER", name: "事業伴走パートナー", price: "220,000", suffix: "円〜", unit: "月額・税込", target: "事業成長を加速させたい中小企業", desc: "経営者と連携し、事業戦略、顧客体験、マーケティング、採用・共創、AI活用を課題に応じて横断的に支援します。", items: ["定例会議・進捗確認", "合意した範囲での実行支援", "稼働範囲・契約期間は個別見積もり"] }
 ];
 
 const fields = [
-  ["事業開発", "新規事業・収益モデル・市場調査"],
-  ["マーケティング", "顧客分析・販売戦略・販路開拓"],
-  ["ブランディング", "コンセプト・商品企画・ブランド設計"],
-  ["プロモーション", "SNS・動画・広告・LP制作"],
-  ["AI活用", "業務効率化・自動化・AIエージェント"],
-  ["プロダクト開発", "MVP・Webサービス・業務アプリ"]
+  {en:"Business Development",title:"事業開発",items:["新規事業の立ち上げ","事業戦略・収益モデル設計","商品企画・市場検証"],outcome:"事業仮説を具体化し、市場での検証に進める。"},
+  {en:"Customer Experience",title:"顧客体験の設計",items:["店舗・サービス体験の改善","顧客導線の設計","顧客接点の価値向上"],outcome:"顧客体験と購買導線の改善案が形になる。"},
+  {en:"Marketing & Sales",title:"マーケティング・販売",items:["販売戦略・販路開拓","SNS・動画・コンテンツ","ブランド・プロモーション設計"],outcome:"顧客に響く訴求と販売戦略が明確になる。"},
+  {en:"Employer Branding",title:"採用・組織の魅力設計",items:["若手採用の戦略設計","企業の魅力の言語化","採用コンテンツ・導線改善"],outcome:"若手に伝わる採用の軸と企業の魅力が整理される。"},
+  {en:"Co-Creation",title:"共創・コミュニティ",items:["イベント・共創企画","企業と若手の接点づくり","実践機会・コミュニティ設計"],outcome:"イベントや共創企画の実施、新たな事業機会につなげる。"},
+  {en:"AI & Product",title:"AI活用・プロダクト開発",items:["AIによる業務効率化","業務アプリ・Webサービス","MVP開発・自動化"],outcome:"業務改善や新しいサービスの具体案を実装に移す。"}
 ];
 
 const challenges = [
   ["01", "商品はあるのに、売上が伸びない。", "新規顧客を獲得する仕組みがなく、既存の取引先や紹介に依存している。"],
   ["02", "新規事業が、構想で止まっている。", "顧客や収益モデルの仮説を整理し、実際の市場で検証したい。"],
   ["03", "販路や発信が、広がらない。", "SNS・広告・ECを活用したいが、戦略や実行する人材が足りない。"],
-  ["04", "AIを、事業に活かせていない。", "業務効率化や新しい顧客体験につなげる具体的な方法がわからない。"]
+  ["04", "AIを、事業に活かせていない。", "業務効率化や新しい顧客体験につなげる具体的な方法がわからない。"],
+  ["05", "若手に、企業の魅力が伝わらない。", "採用の見せ方や応募までの導線、入社前の接点に課題がある。"],
+  ["06", "顧客体験や社外との接点を改善したい。", "店舗・サービス体験を見直したい。イベントや共創企画を形にしたい。"]
 ];
 const process = [["課題の特定","現状・顧客・目標を整理する。"],["戦略の設計","仮説と優先順位を決める。"],["施策の実行","合意した範囲で制作・開発・検証する。"],["検証・改善","結果から次の一手を決める。"]];
 const faq = [
@@ -54,9 +56,9 @@ export default function CriticalSprintPage() {
           <div className="mx-auto max-w-7xl px-5 py-24 md:px-10 md:py-36">
             <p className="text-xs font-semibold tracking-[.24em] text-teal-300">CRITICAL SPRINT — BY AOUMI</p>
             <p className="mt-8 text-sm font-medium text-slate-300">中小企業・個人事業主のための事業開発支援</p>
-            <h1 className="mt-5 text-4xl font-semibold leading-tight tracking-tight text-white sm:text-6xl lg:text-7xl">売り方を変える。<br/>事業を、前に進める。</h1>
-            <p className="mt-8 max-w-xl text-lg leading-8 text-white">商品はある。技術もある。<br/>でも、どう売ればいいかわからない。</p>
-            <p className="mt-5 max-w-2xl text-sm leading-8 text-slate-300 md:text-base">事業戦略・マーケティング・AI活用を通じて、経営課題の整理から施策の実行まで支援します。</p>
+            <h1 className="mt-5 text-4xl font-semibold leading-tight tracking-tight text-white sm:text-6xl lg:text-7xl">企業の可能性を、<br/>事業の前進に。</h1>
+            <p className="mt-8 max-w-xl text-lg leading-8 text-white">価値はあるのに、伝わっていない。<br/>構想はあるのに、形になっていない。</p>
+            <p className="mt-5 max-w-2xl text-sm leading-8 text-slate-300 md:text-base">事業開発・顧客体験・マーケティング・採用・共創・AI活用。戦略の設計から実行まで、企業の変革に伴走します。</p>
             <div className="mt-9 flex flex-wrap gap-3">
               <Link href={consultation} className="rounded-full bg-white px-7 py-4 text-sm font-bold text-slate-950 hover:bg-teal-100">法人向け初回無料相談 →</Link>
               <Link href={spot} className="rounded-full border border-white/50 px-7 py-4 text-sm font-semibold text-white hover:bg-white/10">個人向けスポット相談 →</Link>
@@ -72,13 +74,13 @@ export default function CriticalSprintPage() {
         <section className="ocean-panel"><div className="mx-auto max-w-7xl px-5 py-20 md:px-10 md:py-28">
           <SectionLabel>Our approach</SectionLabel>
           <h2 className="mt-5 text-3xl font-semibold tracking-tight text-slate-900 md:text-5xl">考えるだけで、終わらない。</h2>
-          <p className="mt-5 max-w-3xl leading-8 text-slate-700">自ら事業をつくる立場から、課題の整理と実行を支援します。長期契約を前提とせず、必要な支援を必要な期間だけ。</p>
+          <p className="mt-5 max-w-3xl leading-8 text-slate-700">企業が持つ価値を発掘し、顧客・人材・市場に届く仕組みを設計し、実装する。単なるアドバイスにとどまらず、現場に近い場所で一緒に整理し、形にして、前に進めます。長期契約を前提とせず、必要な支援を必要な期間だけ。</p>
           <ol className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">{process.map(([title,detail],i)=><li key={title} className="rounded-2xl border border-teal-900/10 bg-white/80 p-6"><span className="text-3xl font-light text-teal-700">0{i+1}</span><h3 className="mt-6 text-lg font-semibold">{title}</h3><p className="mt-3 text-sm leading-7 text-slate-600">{detail}</p></li>)}</ol>
         </div></section>
         <section className="sprint-dark"><div className="mx-auto max-w-7xl px-5 py-20 md:px-10 md:py-28">
           <p className="text-xs font-semibold tracking-[.24em] text-teal-300">EXPERTISE</p>
           <h2 className="mt-5 text-3xl font-semibold text-white md:text-5xl">事業を動かす、6つの専門領域。</h2>
-          <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{fields.map(([title,detail],i)=><article key={title} className="rounded-2xl border border-white/15 bg-white/[.05] p-7"><span className="text-sm tracking-widest text-teal-300">0{i+1}</span><h3 className="mt-5 text-xl font-semibold text-white">{title}</h3><p className="mt-3 text-sm leading-7 text-slate-300">{detail}</p></article>)}</div>
+          <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{fields.map((field,i)=><article key={field.en} className="flex flex-col rounded-2xl border border-white/15 bg-white/[.05] p-7"><span className="text-xs font-semibold tracking-widest text-teal-300">0{i+1} / {field.en}</span><h3 className="mt-5 text-xl font-semibold text-white">{field.title}</h3><ul className="mt-5 space-y-3 text-sm leading-7 text-slate-200">{field.items.map(item=><li key={item} className="flex gap-3"><span aria-hidden="true" className="text-teal-300">—</span>{item}</li>)}</ul><div className="mt-auto pt-6"><div className="border-t border-white/20 pt-5"><p className="text-xs font-semibold text-teal-300">目指す成果</p><p className="mt-2 text-sm leading-7 text-slate-200">{field.outcome}</p></div></div></article>)}</div>
         </div></section>
         <section className="mx-auto max-w-7xl px-5 py-20 md:px-10 md:py-28">
           <SectionLabel>Experience</SectionLabel>
