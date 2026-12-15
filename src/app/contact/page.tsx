@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Reveal from "@/components/Reveal";
@@ -9,6 +10,10 @@ const FORM_EMBED_URL =
 const FORM_PUBLIC_URL = "https://forms.gle/Q7UpNSimR3h8ooui9";
 
 export default function ContactPage() {
+  const [service, setService] = useState("");
+  useEffect(() => { setService(new URLSearchParams(window.location.search).get("service") || ""); }, []);
+  const isCorporate = service === "corporate";
+  const isSpot = service === "spot";
   return (
     <div className="min-h-screen bg-white text-slate-900">
       <Header activePage="contact" />
@@ -26,7 +31,7 @@ export default function ContactPage() {
               Contact
             </p>
             <h1 className="mt-3 text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">
-              お問い合わせ
+              {isCorporate ? "法人向け初回無料相談" : isSpot ? "個人向けスポット相談" : "お問い合わせ"}
             </h1>
             <p className="mt-4 max-w-2xl text-sm leading-[1.9] text-slate-600 md:text-[15px]">
               青海株式会社へのご相談・お問い合わせは、下記のフォームからお送りください。
@@ -35,6 +40,7 @@ export default function ContactPage() {
             </p>
           </Reveal>
 
+          {(isCorporate || isSpot) && <div className="mt-7 rounded-2xl border border-teal-200 bg-teal-50 p-6"><p className="font-semibold text-teal-950">{isCorporate ? "クリティカルスプリント｜初回30分無料" : "クリティカルスプリント｜90分 11,000円（税込）"}</p><p className="mt-3 text-sm leading-7 text-slate-700">下記フォームのお問い合わせ内容に「{isCorporate ? "法人向け初回無料相談" : "スポット相談"}」と、ご相談内容・希望日程をご記入ください。送信のみで契約・決済は成立しません。</p></div>}
           {/* Form embed (Google Forms) */}
           <Reveal delay={150}>
             <div className="mt-10 overflow-hidden rounded-3xl border border-slate-200/80 bg-white shadow-sm">

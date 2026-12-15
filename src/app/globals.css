@@ -42,3 +42,5 @@ body {
 
 /* Diagonal brand gradient for the main hero only; dark copy remains readable. */
 .ocean-main-hero { background: linear-gradient(135deg, #38bdf8 0%, #67e8d4 22%, #a5f3fc 46%, #e0f7fa 72%, #ffffff 100%); }
+
+.sprint-dark { background: radial-gradient(ellipse at 98% 100%, #155e63 0%, transparent 65%), linear-gradient(135deg,#080a0b 12%,#10191a 60%,#12383b 100%); color: #fff; }
