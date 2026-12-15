@@ -41,6 +41,13 @@ const industries = [
   {en:"Retail & Lifestyle",title:"小売・専門店",examples:"アパレル、雑貨、生活用品、地域の専門店・多店舗企業など",support:"店舗コンセプト、購買導線、商品訴求、SNS・EC連携、リピーター施策。"},
   {en:"Hospitality & Local Services",title:"宿泊・地域サービス",examples:"ホテル、旅館、体験施設、スクールなど",support:"予約導線の改善、体験価値の設計、地域の集客・販促、新サービス企画。"}
 ];
+const cases = [
+  {id:"barber",en:"BARBER / BEAUTY",title:"理容院",headline:"売上が約3倍規模に",intro:"地域の理容院における店舗集客の改善。",actions:["Googleマップを活用した店舗情報・集客導線の最適化","Instagram運用と店舗への来店導線の改善"],result:"支援を通じて売上が約3倍規模に増加。",note:"代表者の当時の把握に基づく概数。比較期間・集計条件は未確認です。"},
+  {id:"patisserie",en:"FOOD & SWEETS",title:"名古屋の洋菓子店",headline:"20〜30名規模の参加型企画",intro:"SNSを活用し、お客様と店舗が直接つながる独自企画を支援。",actions:["参加型企画の立案・実行伴走","従業員が考案したケーキの企画・実行支援"],result:"20〜30名規模の参加者を集める企画を実現。従業員発案のケーキ施策も実行。",note:""},
+  {id:"auto-service",en:"AUTOMOTIVE SERVICE",title:"自動車整備工場",headline:"県外からの来店につながる導線",intro:"三重県桑名市の自動車整備工場におけるデジタル集客の改善。",actions:["Googleマップによる店舗集客の最適化","Instagram運用・情報発信の支援"],result:"Googleマップ経由の集客が増加。Instagramを通じ、山口県や大阪など遠方からの来店につながった。",note:""},
+  {id:"interior",en:"INTERIOR & LIFESTYLE",title:"インテリア事業",headline:"戦略から店舗・ECの実行まで",intro:"インテリア事業の初期段階から、事業と店舗の全体設計に関与。",actions:["事業戦略・店舗全体の設計","Web・EC展開、SNSとSNS広告の集客導線構築","マルシェ出店などの実行支援"],result:"店舗とオンライン双方を含む事業づくりを横断的に支援。",note:"支援範囲の紹介であり、売上等の定量成果は掲載していません。"}
+];
+
 const process = [["課題の特定","現状・顧客・目標を整理する。"],["戦略の設計","仮説と優先順位を決める。"],["施策の実行","合意した範囲で制作・開発・検証する。"],["検証・改善","結果から次の一手を決める。"]];
 const faq = [
   ["何を相談すればよいか整理できていなくても大丈夫ですか？","はい。現状と目指す状態をお聞きし、課題を整理するところから始めます。"],
@@ -73,7 +80,7 @@ export default function CriticalSprintPage() {
               <Link href={consultation} className="rounded-full bg-white px-7 py-4 text-sm font-bold text-slate-950 hover:bg-teal-100">法人向け初回無料相談 →</Link>
               <Link href={spot} className="rounded-full border border-white/50 px-7 py-4 text-sm font-semibold text-white hover:bg-white/10">個人向けスポット相談 →</Link>
             </div>
-            <p className="mt-5 text-xs leading-6 text-slate-300">法人初回30分無料 ／ 個人90分11,000円（税込） ／ オンライン対応</p><a href="#customers" className="mt-6 inline-block text-sm font-medium text-teal-200 underline underline-offset-4">対象となる経営者・業界を見る ↓</a>
+            <p className="mt-5 text-xs leading-6 text-slate-300">法人初回30分無料 ／ 個人90分11,000円（税込） ／ オンライン対応</p><a href="#customers" className="mt-6 inline-block text-sm font-medium text-teal-200 underline underline-offset-4">対象となる経営者・業界を見る ↓</a><a href="#cases" className="ml-5 mt-6 inline-block text-sm font-medium text-teal-200 underline underline-offset-4">支援実績を見る ↓</a>
           </div>
         </section>
         <section id="customers" className="mx-auto max-w-7xl scroll-mt-36 px-5 py-20 md:px-10 md:py-28">
@@ -126,14 +133,24 @@ export default function CriticalSprintPage() {
           <h2 className="mt-5 text-3xl font-semibold text-white md:text-5xl">事業を動かす、6つの専門領域。</h2>
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{fields.map((field,i)=><article key={field.en} className="flex flex-col rounded-2xl border border-white/15 bg-white/[.05] p-7"><span className="text-xs font-semibold tracking-widest text-teal-300">0{i+1} / {field.en}</span><h3 className="mt-5 text-xl font-semibold text-white">{field.title}</h3><ul className="mt-5 space-y-3 text-sm leading-7 text-slate-200">{field.items.map(item=><li key={item} className="flex gap-3"><span aria-hidden="true" className="text-teal-300">—</span>{item}</li>)}</ul><div className="mt-auto pt-6"><div className="border-t border-white/20 pt-5"><p className="text-xs font-semibold text-teal-300">目指す成果</p><p className="mt-2 text-sm leading-7 text-slate-200">{field.outcome}</p></div></div></article>)}</div>
         </div></section>
-        <section className="mx-auto max-w-7xl px-5 py-20 md:px-10 md:py-28">
-          <SectionLabel>Experience</SectionLabel>
-          <h2 className="mt-5 text-3xl font-semibold text-slate-900 md:text-5xl">実践から、支援へ。</h2>
-          <p className="mt-5 max-w-3xl leading-8 text-slate-600">青海のこれまでの取り組みと、自社事業の経験を支援に活かします。</p>
+        <section id="cases" className="mx-auto max-w-7xl scroll-mt-36 px-5 py-20 md:px-10 md:py-28">
+          <SectionLabel>Case studies</SectionLabel>
+          <h2 className="mt-5 text-3xl font-semibold tracking-tight text-slate-900 md:text-5xl">構想を、実際の成果へ。</h2>
+          <p className="mt-5 max-w-3xl leading-8 text-slate-600">店舗の集客、顧客参加型企画、事業の立ち上げ。青海代表・渡辺啓太が個人事業時代に携わった支援事例をご紹介します。</p>
           <div className="mt-10 grid gap-5 md:grid-cols-2">
-            <article className="rounded-3xl border border-slate-200 p-8"><p className="text-xs font-semibold tracking-widest text-teal-700">CLIENT SUPPORT / 支援経験</p><h3 className="mt-5 text-2xl font-semibold">地域企業の事業伴走</h3><p className="mt-4 leading-8 text-slate-600">顧客体験や事業運営に関する課題を扱う事業伴走に取り組んできました。</p></article>
-            <article className="ocean-panel rounded-3xl p-8"><p className="text-xs font-semibold tracking-widest text-teal-800">OWN BUSINESS / 自社事業</p><h3 className="mt-5 text-2xl font-semibold">プロダクト開発とコマース</h3><p className="mt-4 leading-8 text-slate-700">自社サービスの企画・開発や、国内外のコマース、AIを活用した業務設計に取り組んでいます。</p></article>
+            {cases.map((item,i)=><article key={item.id} id={item.id} className="flex scroll-mt-36 flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white">
+              <div className="sprint-dark p-7 md:p-9"><p className="text-xs font-semibold tracking-widest text-teal-300">CASE 0{i+1} / {item.en}</p><h3 className="mt-4 text-sm font-medium text-slate-300">{item.title}</h3><p className="mt-3 text-2xl font-semibold leading-snug text-white md:text-3xl">{item.headline}</p></div>
+              <div className="flex flex-1 flex-col p-7 md:p-9">
+                <p className="text-sm leading-7 text-slate-600">{item.intro}</p>
+                <p className="mt-6 text-xs font-semibold tracking-widest text-teal-800">APPROACH / 支援内容</p>
+                <ul className="mt-3 space-y-2 text-sm leading-7 text-slate-700">{item.actions.map(action=><li key={action} className="flex gap-3"><span aria-hidden="true" className="text-teal-700">—</span>{action}</li>)}</ul>
+                <div className="mt-auto pt-6"><div className="border-t border-slate-200 pt-5"><p className="text-xs font-semibold tracking-widest text-teal-800">RESULT / 成果・実施内容</p><p className="mt-3 font-medium leading-8 text-slate-900">{item.result}</p>{item.note && <p className="mt-3 text-xs leading-6 text-slate-500">{item.note}</p>}</div></div>
+              </div>
+            </article>)}
           </div>
+          <p className="mt-6 text-sm leading-7 text-slate-600">その他、和菓子店などの支援経験もあります。掲載事例は代表者の個人事業時代の実績であり、青海株式会社としての契約実績とは区別しています。支援先の名称は非公開です。個別の成果は支援条件によって異なります。</p>
+          <div className="ocean-panel mt-10 rounded-3xl p-7 md:p-9"><p className="text-xs font-semibold tracking-widest text-teal-800">OWN BUSINESS / 自社事業</p><h3 className="mt-4 text-2xl font-semibold text-slate-900">自ら事業をつくる経験も、支援に。</h3><p className="mt-4 max-w-3xl leading-8 text-slate-700">青海では自社サービスの企画・開発、国内外のコマース、AIを活用した業務設計に取り組んでいます。こうした自社事業の実践も、支援の設計に活かします。</p></div>
+          <Link href={consultation} className="ocean-button mt-8 inline-block rounded-full px-7 py-3 text-sm font-semibold text-white">自社の課題について相談する →</Link>
         </section>
         <section id="plans" className="scroll-mt-36 bg-[#f0f4f7]">
           <div className="mx-auto max-w-7xl px-5 py-20 md:px-10">
