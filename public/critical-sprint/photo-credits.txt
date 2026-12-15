@@ -1,0 +1,6 @@
+Illustrative stock photography from Unsplash, not photographs of clients. Unsplash License.
+hero: https://unsplash.com/photos/hwREtns89PU
+barber: https://unsplash.com/photos/XG5OAQYxi4g
+patisserie: https://unsplash.com/photos/XbKd5FGDd3s
+auto-service: https://unsplash.com/photos/e-szzgHNNCs
+interior: https://unsplash.com/photos/izNyv6_tje0
