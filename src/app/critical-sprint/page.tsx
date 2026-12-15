@@ -67,11 +67,9 @@ export default function CriticalSprintPage() {
       <Header activePage="critical-sprint" />
       <main>
         <section className="sprint-dark relative isolate overflow-hidden">
-          <svg aria-hidden="true" viewBox="0 0 640 500" className="pointer-events-none absolute -right-32 bottom-0 -z-10 h-full w-auto opacity-60 md:right-0" fill="none">
-            {Array.from({length:18},(_,i)=><path key={i} d={`M${i*16-100} 520 Q${170+i*12} ${420-i*20} ${650-i*8} ${-60+i*18}`} stroke={i%2?"#2dd4bf":"#38bdf8"} strokeWidth=".8" opacity={.12+i*.025}/>)}
-          </svg>
-          <div className="mx-auto max-w-7xl px-5 py-24 md:px-10 md:py-36">
-            <p className="text-xs font-semibold tracking-[.24em] text-teal-300">CRITICAL SPRINT — BY AOUMI</p>
+          <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 overflow-hidden"><div className="absolute inset-y-0 right-0 w-full bg-[url('/critical-sprint/hero.svg')] bg-cover bg-center opacity-55 md:w-[62%] md:opacity-90"/><div className="absolute inset-0 bg-gradient-to-r from-[#080a0b] via-[#102728]/90 to-[#102728]/20"/><div className="absolute inset-0 bg-gradient-to-t from-[#080a0b]/80 via-transparent to-transparent"/></div>
+          <div className="mx-auto max-w-7xl px-5 pb-12 pt-20 md:px-10 md:pb-16 md:pt-28">
+            <p className="text-xs font-semibold tracking-[.24em] text-teal-300">クリティカルスプリント / CRITICAL SPRINT</p>
             <p className="mt-8 text-sm font-medium text-slate-300">創業・第二創業に挑む経営者のための事業開発支援</p>
             <h1 className="mt-5 text-4xl font-semibold leading-tight tracking-tight text-white sm:text-6xl lg:text-7xl">企業の可能性を、<br/>事業の前進に。</h1>
             <p className="mt-8 max-w-xl text-lg leading-8 text-white">ゼロから事業をつくる人も、<br/>受け継いだ事業を進化させる人も。</p>
@@ -81,6 +79,22 @@ export default function CriticalSprintPage() {
               <Link href={spot} className="rounded-full border border-white/50 px-7 py-4 text-sm font-semibold text-white hover:bg-white/10">個人向けスポット相談 →</Link>
             </div>
             <p className="mt-5 text-xs leading-6 text-slate-300">法人初回30分無料 ／ 個人90分11,000円（税込） ／ オンライン対応</p><a href="#customers" className="mt-6 inline-block text-sm font-medium text-teal-200 underline underline-offset-4">対象となる経営者・業界を見る ↓</a><a href="#cases" className="ml-5 mt-6 inline-block text-sm font-medium text-teal-200 underline underline-offset-4">支援実績を見る ↓</a>
+          </div>
+          <div className="mx-auto max-w-7xl px-5 pb-9 md:px-10 md:pb-12">
+            <div className="rounded-2xl border border-white/20 bg-[#0e2527]/85 p-5 backdrop-blur md:p-7">
+              <div className="flex flex-wrap items-baseline justify-between gap-2"><h2 className="text-lg font-bold text-white">支援実績（一部抜粋）</h2><span className="text-xs text-slate-300">代表者の個人事業時代の支援実績</span></div>
+              <div className="mt-5 grid grid-cols-2 gap-3 lg:grid-cols-4">
+                {cases.map((item)=><a key={item.id} href={"#"+item.id} className="rounded-xl border border-white/15 bg-white/5 p-4 transition hover:bg-white/10"><p className="text-xs font-medium text-teal-200">{item.title}</p><p className="mt-2 text-lg font-semibold leading-snug text-white">{item.headline}</p><span className="mt-3 inline-block text-xs text-slate-300">事例を見る →</span></a>)}
+              </div>
+              <p className="mt-4 text-xs leading-6 text-slate-300">理容院の売上は当時の把握に基づく概数で、比較期間・集計条件は未確認です。背景は支援先を表すものではないイメージ画像です。</p>
+            </div>
+          </div>
+        </section>
+        <section id="case-overview" className="border-b border-slate-200 bg-[#f4f7f7]">
+          <div className="mx-auto max-w-7xl px-5 py-14 md:px-10 md:py-20">
+            <div className="flex flex-wrap items-end justify-between gap-5"><div><SectionLabel>Case studies</SectionLabel><h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-900 md:text-5xl">支援実績・事例</h2><p className="mt-4 text-sm leading-7 text-slate-600">店舗集客、販売、企画、事業づくり。代表者の個人事業時代の支援実績を紹介します。</p></div><a href="#cases" className="rounded-full border border-teal-800 px-5 py-3 text-sm font-semibold text-teal-900 hover:bg-teal-50">詳細事例を見る ↓</a></div>
+            <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">{cases.map((item,i)=><a key={item.id} href={"#"+item.id} className="group overflow-hidden rounded-2xl border border-slate-200 bg-white transition hover:-translate-y-1 hover:shadow-md"><div className="relative aspect-[16/10] overflow-hidden bg-teal-50"><div aria-hidden="true" className="absolute inset-0 bg-cover bg-center transition group-hover:scale-105" style={{backgroundImage:"url('/critical-sprint/"+item.id+".svg')"}}/><span className="absolute bottom-2 right-2 rounded bg-white/90 px-2 py-1 text-[10px] text-slate-700">イメージ画像</span></div><div className="p-5"><p className="text-xs font-semibold text-teal-800">CASE 0{i+1} / {item.title}</p><h3 className="mt-3 text-lg font-semibold leading-snug text-slate-900">{item.headline}</h3><p className="mt-3 text-sm leading-7 text-slate-600">{item.result}</p>{item.id==="barber" && <p className="mt-2 text-[11px] leading-5 text-slate-500">当時の把握に基づく概数</p>}<span className="mt-4 inline-block text-sm font-semibold text-teal-800">詳細を見る →</span></div></a>)}</div>
+            <p className="mt-5 text-xs leading-6 text-slate-500">画像は業種を表現したイメージで、実際の支援先ではありません。事例は青海株式会社設立前の代表者の支援経験です。</p>
           </div>
         </section>
         <section id="customers" className="mx-auto max-w-7xl scroll-mt-36 px-5 py-20 md:px-10 md:py-28">
@@ -135,11 +149,11 @@ export default function CriticalSprintPage() {
         </div></section>
         <section id="cases" className="mx-auto max-w-7xl scroll-mt-36 px-5 py-20 md:px-10 md:py-28">
           <SectionLabel>Case studies</SectionLabel>
-          <h2 className="mt-5 text-3xl font-semibold tracking-tight text-slate-900 md:text-5xl">構想を、実際の成果へ。</h2>
+          <h2 className="mt-5 text-3xl font-semibold tracking-tight text-slate-900 md:text-5xl">支援実績・事例の詳細</h2>
           <p className="mt-5 max-w-3xl leading-8 text-slate-600">店舗の集客、顧客参加型企画、事業の立ち上げ。青海代表・渡辺啓太が個人事業時代に携わった支援事例をご紹介します。</p>
           <div className="mt-10 grid gap-5 md:grid-cols-2">
             {cases.map((item,i)=><article key={item.id} id={item.id} className="flex scroll-mt-36 flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white">
-              <div className="sprint-dark p-7 md:p-9"><p className="text-xs font-semibold tracking-widest text-teal-300">CASE 0{i+1} / {item.en}</p><h3 className="mt-4 text-sm font-medium text-slate-300">{item.title}</h3><p className="mt-3 text-2xl font-semibold leading-snug text-white md:text-3xl">{item.headline}</p></div>
+              <div className="relative aspect-[16/8] bg-cover bg-center" style={{backgroundImage:"url('/critical-sprint/"+item.id+".svg')"}}><span className="absolute bottom-3 right-3 rounded bg-white/90 px-2 py-1 text-xs text-slate-700">イメージ画像</span></div><div className="sprint-dark p-7 md:p-9"><p className="text-xs font-semibold tracking-widest text-teal-300">CASE 0{i+1} / {item.en}</p><h3 className="mt-4 text-sm font-medium text-slate-300">{item.title}</h3><p className="mt-3 text-2xl font-semibold leading-snug text-white md:text-3xl">{item.headline}</p></div>
               <div className="flex flex-1 flex-col p-7 md:p-9">
                 <p className="text-sm leading-7 text-slate-600">{item.intro}</p>
                 <p className="mt-6 text-xs font-semibold tracking-widest text-teal-800">APPROACH / 支援内容</p>
