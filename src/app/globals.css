@@ -44,3 +44,14 @@ body {
 .ocean-main-hero { background: linear-gradient(135deg, #38bdf8 0%, #67e8d4 22%, #a5f3fc 46%, #e0f7fa 72%, #ffffff 100%); }
 
 .sprint-dark { background: radial-gradient(ellipse at 98% 100%, #155e63 0%, transparent 65%), linear-gradient(135deg,#080a0b 12%,#10191a 60%,#12383b 100%); color: #fff; }
+
+/* Larger, readable typography across the site. Keep minor metadata distinct. */
+body { font-size: 17px; line-height: 1.7; }
+main p.text-sm, main ul.text-sm, main ol.text-sm, main div.text-sm { font-size: 1rem; line-height: 1.8; }
+main a.text-sm, main summary { font-size: 1rem; }
+main a.rounded-full { min-height: 48px; }
+main p.leading-8, main p.leading-9 { font-size: max(1.0625rem, 1em); }
+.photo-hero { background-color:#0b242b; background-size:cover; background-position:center; color:#fff; }
+.trade-hero { background-position: center 48%; }
+.sprint-photo-hero { background-position: center 46%; }
+@media(max-width:767px) { html{scrollbar-gutter:auto} main p.text-xs:not([class*="tracking"]) {font-size:.875rem; line-height:1.6} main h2{line-height:1.35} .photo-hero {background-position:60% center} .photo-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(4,18,25,.28),rgba(4,18,25,.55))} .sprint-photo-hero a.rounded-full{display:inline-flex;align-items:center;justify-content:center;width:100%} }

@@ -73,27 +73,20 @@ export default function CriticalSprintPage() {
     <>
       <Header activePage="critical-sprint" />
       <main>
-        <section className="sprint-dark relative isolate overflow-hidden">
-          <div className="mx-auto grid max-w-7xl items-center gap-8 px-5 pb-10 pt-16 md:px-10 md:pb-14 md:pt-24 lg:grid-cols-[1.15fr_1fr] lg:gap-12">
-            <div>
+        <section className="photo-hero sprint-photo-hero relative isolate overflow-hidden" style={{backgroundImage:`linear-gradient(90deg,rgba(5,18,20,.94) 0%,rgba(5,26,29,.79) 49%,rgba(5,26,29,.25) 100%),url("${casePhotos.hero}")`}}>
+          <div className="mx-auto max-w-7xl px-5 pb-12 pt-20 md:px-10 md:pb-16 md:pt-28">
+            <div className="max-w-[760px]">
             <p className="text-xs font-semibold tracking-[.24em] text-teal-300">クリティカルスプリント / CRITICAL SPRINT</p>
             <p className="mt-8 text-sm font-medium text-slate-300">創業・第二創業に挑む経営者のための事業開発支援</p>
-            <h1 className="mt-5 text-4xl font-semibold leading-tight tracking-tight text-white sm:text-6xl lg:text-7xl">企業の可能性を、<br/>事業の前進に。</h1>
+            <h1 className="mt-5 text-[clamp(2.5rem,6vw,4.8rem)] font-semibold leading-tight tracking-tight text-white">企業の可能性を、<br/>事業の前進に。</h1>
             <p className="mt-8 max-w-xl text-lg leading-8 text-white">ゼロから事業をつくる人も、<br/>受け継いだ事業を進化させる人も。</p>
-            <p className="mt-5 max-w-2xl text-sm leading-8 text-slate-300 md:text-base">創業期の若手起業家には、最初の顧客と売上をつくる支援を。店舗経営者やアトツギには、新規来店、予約・成約率、リピート率の改善、新店舗や新サービスの立ち上げを。戦略の設計から実行まで伴走します。</p>
+            <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-100 md:text-lg">創業期の若手起業家には、最初の顧客と売上をつくる支援を。店舗経営者やアトツギには、新規来店、予約・成約率、リピート率の改善、新店舗や新サービスの立ち上げを。戦略の設計から実行まで伴走します。</p>
             <div className="mt-9 flex flex-wrap gap-3">
-              <Link href={consultation} className="rounded-full bg-white px-7 py-4 text-sm font-bold text-slate-950 hover:bg-teal-100">法人向け初回無料相談 →</Link>
-              <Link href={spot} className="rounded-full border border-white/50 px-7 py-4 text-sm font-semibold text-white hover:bg-white/10">個人向けスポット相談 →</Link>
+              <Link href={consultation} className="rounded-full bg-white px-7 py-4 text-base font-bold text-slate-950 hover:bg-teal-100">法人向け初回無料相談 →</Link>
+              <Link href={spot} className="rounded-full border border-white/50 px-7 py-4 text-base font-semibold text-white hover:bg-white/10">個人向けスポット相談 →</Link>
             </div>
             <p className="mt-5 text-xs leading-6 text-slate-300">法人初回30分無料 ／ 個人90分11,000円（税込） ／ オンライン対応</p><a href="#customers" className="mt-6 inline-block text-sm font-medium text-teal-200 underline underline-offset-4">対象となる経営者・業界を見る ↓</a><a href="#cases" className="ml-5 mt-6 inline-block text-sm font-medium text-teal-200 underline underline-offset-4">支援実績を見る ↓</a>
             </div>
-            <figure className="min-w-0">
-              <div className="overflow-hidden rounded-3xl border border-white/20 bg-[#142729] p-2 md:p-3">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src="https://images.unsplash.com/photo-1770012117402-853655541b9b?auto=format&fit=max&w=1200&q=85" alt="店舗で働くバリスタとカフェの店内を表すイメージ" className="mx-auto block h-auto max-h-[440px] w-full rounded-2xl object-contain" fetchPriority="high" />
-              </div>
-              <figcaption className="mt-2 text-right text-xs text-slate-300">店舗ビジネスのイメージ写真</figcaption>
-            </figure>
           </div>
           <div className="mx-auto max-w-7xl px-5 pb-9 md:px-10 md:pb-12">
             <div className="rounded-2xl border border-white/20 bg-[#0e2527]/85 p-5 backdrop-blur md:p-7">
