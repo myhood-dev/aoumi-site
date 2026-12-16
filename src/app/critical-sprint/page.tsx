@@ -41,10 +41,10 @@ const casePhotos: Record<string, string> = {
   "interior": "https://images.unsplash.com/photo-1782177388316-7546da332c3a?auto=format&fit=crop&w=1000&q=85"
 };
 const cases = [
-  {id:"barber",en:"BARBER / BEAUTY",title:"理容院",headline:"地域の理容院に、新たな集客導線を。",intro:"地域の理容院における店舗集客の改善を無償で支援。",actions:["Googleマップを活用した店舗情報・集客導線の最適化","Instagramを活用した店舗の魅力発信","オンラインから実店舗への来店導線の設計"],result:"GoogleマップとInstagramを活用した新規顧客獲得に向けた取り組みを支援。",note:"代表者の個人事業時代における無償支援の事例です。"},
+  {id:"interior",en:"INTERIOR & LIFESTYLE",title:"インテリア事業",headline:"戦略から店舗・ECの実行まで",intro:"インテリア事業の初期段階から、事業と店舗の全体設計に関与。",actions:["事業戦略・店舗全体の設計","Web・EC展開、SNSとSNS広告の集客導線構築","マルシェ出店などの実行支援"],result:"店舗とオンライン双方を含む事業づくりを横断的に支援。",note:"支援範囲の紹介であり、売上等の定量成果は掲載していません。"},
   {id:"patisserie",en:"FOOD & SWEETS",title:"名古屋の洋菓子店",headline:"20〜30名規模の参加型企画",intro:"SNSを活用し、お客様と店舗が直接つながる独自企画を支援。",actions:["参加型企画の立案・実行伴走","従業員が考案したケーキの企画・実行支援"],result:"20〜30名規模の参加者を集める企画を実現。従業員発案のケーキ施策も実行。",note:""},
   {id:"auto-service",en:"AUTOMOTIVE SERVICE",title:"自動車整備工場",headline:"県外からの来店につながる導線",intro:"三重県桑名市の自動車整備工場におけるデジタル集客の改善。",actions:["Googleマップによる店舗集客の最適化","Instagram運用・情報発信の支援"],result:"Googleマップ経由の集客が増加。Instagramを通じ、山口県や大阪府など遠方からの来店につながった。",note:""},
-  {id:"interior",en:"INTERIOR & LIFESTYLE",title:"インテリア事業",headline:"戦略から店舗・ECの実行まで",intro:"インテリア事業の初期段階から、事業と店舗の全体設計に関与。",actions:["事業戦略・店舗全体の設計","Web・EC展開、SNSとSNS広告の集客導線構築","マルシェ出店などの実行支援"],result:"店舗とオンライン双方を含む事業づくりを横断的に支援。",note:"支援範囲の紹介であり、売上等の定量成果は掲載していません。"}
+  {id:"barber",en:"BARBER / BEAUTY",title:"理容院",headline:"地域の理容院に、新たな集客導線を。",intro:"地域の理容院における店舗集客の改善を支援。",actions:["Googleマップを活用した店舗情報・集客導線の最適化","Instagramを活用した店舗の魅力発信","オンラインから実店舗への来店導線の設計"],result:"GoogleマップとInstagramを活用した新規顧客獲得に向けた取り組みを支援。",note:""}
 ];
 
 const process = [["課題の特定","現状・顧客・目標を整理する。"],["戦略の設計","仮説と優先順位を決める。"],["施策の実行","合意した範囲で制作・開発・検証する。"],["検証・改善","結果から次の一手を決める。"]];
@@ -77,23 +77,14 @@ export default function CriticalSprintPage() {
               <Link href={consultation} className="rounded-full bg-white px-7 py-4 text-base font-bold text-slate-950 hover:bg-teal-100">法人向け初回無料相談 →</Link>
               <Link href={spot} className="rounded-full border border-white/50 px-7 py-4 text-base font-semibold text-white hover:bg-white/10">個人向けスポット相談 →</Link>
             </div>
-            <p className="mt-5 text-xs leading-6 text-slate-300">法人初回30分無料 ／ 個人90分11,000円（税込） ／ オンライン対応</p><a href="#customers" className="mt-6 inline-block text-sm font-medium text-teal-200 underline underline-offset-4">対象となる経営者・業界を見る ↓</a><a href="#cases" className="ml-5 mt-6 inline-block text-sm font-medium text-teal-200 underline underline-offset-4">支援実績を見る ↓</a>
-            </div>
-          </div>
-          <div className="mx-auto max-w-7xl px-5 pb-9 md:px-10 md:pb-12">
-            <div className="rounded-2xl border border-white/20 bg-[#0e2527]/85 p-5 backdrop-blur md:p-7">
-              <div className="flex flex-wrap items-baseline justify-between gap-2"><h2 className="text-lg font-bold text-white">支援実績（一部抜粋）</h2><span className="text-xs text-slate-300">代表者の個人事業時代の支援実績</span></div>
-              <div className="mt-5 grid grid-cols-2 gap-3 lg:grid-cols-4">
-                {cases.map((item)=><a key={item.id} href={"#"+item.id} className="rounded-xl border border-white/15 bg-white/5 p-4 transition hover:bg-white/10"><p className="text-xs font-medium text-teal-200">{item.title}</p><p className="mt-2 text-lg font-semibold leading-snug text-white">{item.headline}</p><span className="mt-3 inline-block text-xs text-slate-300">事例を見る →</span></a>)}
-              </div>
-              <p className="mt-4 text-xs leading-6 text-slate-300">理容院は無償支援の事例です。写真は実際の支援先ではありません。</p>
+            <p className="mt-5 text-xs leading-6 text-slate-300">法人初回30分無料 ／ 個人90分11,000円（税込） ／ オンライン対応</p><a href="#customers" className="mt-6 inline-block text-sm font-medium text-teal-200 underline underline-offset-4">対象となる経営者・業界を見る ↓</a><a href="#case-overview" className="ml-5 mt-6 inline-block text-sm font-medium text-teal-200 underline underline-offset-4">支援実績を見る ↓</a>
             </div>
           </div>
         </section>
         <section id="case-overview" className="border-b border-slate-200 bg-[#f4f7f7]">
           <div className="mx-auto max-w-7xl px-5 py-14 md:px-10 md:py-20">
             <div className="flex flex-wrap items-end justify-between gap-5"><div><SectionLabel>Case studies</SectionLabel><h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-900 md:text-5xl">支援実績・事例</h2><p className="mt-4 text-sm leading-7 text-slate-600">店舗集客、販売、企画、事業づくり。代表者の個人事業時代の支援実績を紹介します。</p></div><a href="#cases" className="rounded-full border border-teal-800 px-5 py-3 text-sm font-semibold text-teal-900 hover:bg-teal-50">詳細事例を見る ↓</a></div>
-            <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">{cases.map((item,i)=><a key={item.id} href={"#"+item.id} className="group overflow-hidden rounded-2xl border border-slate-200 bg-white transition hover:-translate-y-1 hover:shadow-md"><div className="relative aspect-[16/10] overflow-hidden bg-teal-50"><div aria-hidden="true" className="absolute inset-0 bg-cover bg-center transition group-hover:scale-105" style={{backgroundImage:`url("${casePhotos[item.id]}")`}}/><span className="absolute bottom-2 right-2 rounded bg-white/90 px-2 py-1 text-[10px] text-slate-700">イメージ画像</span></div><div className="p-5"><p className="text-xs font-semibold text-teal-800">CASE 0{i+1} / {item.title}</p><h3 className="mt-3 text-lg font-semibold leading-snug text-slate-900">{item.headline}</h3><p className="mt-3 text-sm leading-7 text-slate-600">{item.result}</p>{item.id==="barber" && <p className="mt-2 text-xs text-slate-500">無償支援の事例</p>}<span className="mt-4 inline-block text-sm font-semibold text-teal-800">詳細を見る →</span></div></a>)}</div>
+            <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">{cases.map((item,i)=><a key={item.id} href={"#"+item.id} className="group overflow-hidden rounded-2xl border border-slate-200 bg-white transition hover:-translate-y-1 hover:shadow-md"><div className="relative aspect-[16/10] overflow-hidden bg-teal-50"><div aria-hidden="true" className="absolute inset-0 bg-cover bg-center transition group-hover:scale-105" style={{backgroundImage:`url("${casePhotos[item.id]}")`}}/><span className="absolute bottom-2 right-2 rounded bg-white/90 px-2 py-1 text-[10px] text-slate-700">イメージ画像</span></div><div className="p-5"><p className="text-xs font-semibold text-teal-800">CASE 0{i+1} / {item.title}</p><h3 className="mt-3 text-lg font-semibold leading-snug text-slate-900">{item.headline}</h3><p className="mt-3 text-sm leading-7 text-slate-600">{item.result}</p><span className="mt-4 inline-block text-sm font-semibold text-teal-800">詳細を見る →</span></div></a>)}</div>
             <p className="mt-5 text-xs leading-6 text-slate-500">画像は業種を表現したイメージで、実際の支援先ではありません。事例は青海株式会社設立前の代表者の支援経験です。</p>
           </div>
         </section>
@@ -159,7 +150,7 @@ export default function CriticalSprintPage() {
             </article>)}
           </div>
           <p className="mt-6 text-sm leading-7 text-slate-600">その他、和菓子店などの支援経験もあります。掲載事例は代表者の個人事業時代の実績であり、青海株式会社としての契約実績とは区別しています。支援先の名称は非公開です。個別の成果は支援条件によって異なります。</p>
-          <div className="ocean-panel mt-10 rounded-3xl p-7 md:p-9"><p className="text-xs font-semibold tracking-widest text-teal-800">OWN BUSINESS / 自社事業</p><h3 className="mt-4 text-2xl font-semibold text-slate-900">自ら事業をつくる経験も、支援に。</h3><p className="mt-4 max-w-3xl leading-8 text-slate-700">青海では自社SNS「MyHood（挑戦者が本音で仲間を集めるSNS）」の企画・開発、国内外のコマース、AIを活用した業務設計に取り組んでいます。こうした自社事業の実践も、支援の設計に活かします。</p></div>
+          <div className="ocean-panel mt-10 rounded-3xl p-7 md:p-9"><p className="text-xs font-semibold tracking-widest text-teal-800">OWN BUSINESS / 自社事業</p><h3 className="mt-4 text-2xl font-semibold text-slate-900">自ら事業をつくる経験も、支援に。</h3><p className="mt-4 max-w-3xl leading-8 text-slate-700">青海では自社SNS「MyHood（挑戦者が本音で仲間を集めるSNS・招待制）」の企画・開発、国内外のコマース、AIを活用した業務設計に取り組んでいます。こうした自社事業の実践も、支援の設計に活かします。</p></div>
           <Link href={consultation} className="ocean-button mt-8 inline-block rounded-full px-7 py-3 text-sm font-semibold text-white">自社の課題について相談する →</Link>
         </section>
         <section id="plans" className="scroll-mt-36 bg-[#f0f4f7]">
