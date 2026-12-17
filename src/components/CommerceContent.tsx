@@ -1,7 +1,7 @@
 import Link from "next/link";
 export const strengths = [
  {number:"01",en:"AI Native",title:"商業活動の知能化",description:"市場分析、商品発掘、クリエイティブ制作、販売管理にAIを組み込み、商業活動の生産性と意思決定の精度を高めます。"},
- {number:"02",en:"Demand Creation",title:"需要を生み出す力",description:"商品の価値を見つけ、動画・SNS・ブランド設計を通じて伝え、購買機会を生み出すことを目指します。"},
+ {number:"02",en:"Demand Creation",title:"需要を生み出す力",description:"市場に向き合い、顧客が求める価値を捉え、商品・サービスの設計からブランド、プロモーション、販売、改善までを通じて需要を生み出します。"},
  {number:"03",en:"Global Commerce",title:"市場を越える販売力",description:"国内外のECやソーシャルコマースを活用し、商品と市場をつなぐ新たな販路を開拓します。"}
 ];
 export function SectionLabel({children}:{children:React.ReactNode}) {return <p className="text-xs font-semibold uppercase tracking-[.22em] text-[#176b8a]">{children}</p>}
